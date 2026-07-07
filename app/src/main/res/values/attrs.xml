@@ -1,0 +1,5 @@
+<resources>
+    <declare-styleable name="LudoBoardView">
+        <attr name="boardColor" format="color" />
+    </declare-styleable>
+</resources>

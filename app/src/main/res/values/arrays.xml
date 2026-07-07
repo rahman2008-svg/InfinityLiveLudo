@@ -1,0 +1,9 @@
+<resources>
+    <string-array name="ai_difficulty">
+        <item>Easy</item>
+        <item>Normal</item>
+        <item>Hard</item>
+        <item>Expert</item>
+        <item>Master</item>
+    </string-array>
+</resources>
